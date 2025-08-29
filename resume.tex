@@ -1,0 +1,279 @@
+%-------------------------
+% Resume in Latex
+% Author
+% License : MIT
+%------------------------
+
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\setlength{\multicolsep}{0pt} 
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.5in}
+%\addtolength{\evensidemargin}{-0.5in}
+%\addtolength{\textwidth}{1in}
+\usepackage[most]{tcolorbox}
+\tcbset{
+	frame code={}
+	center title,
+	left=0pt,
+	right=0pt,
+	top=0pt,
+	bottom=0pt,
+	colback=gray!20,
+	colframe=white,
+	width=\dimexpr\textwidth\relax,
+	enlarge left by=-2mm,
+	boxsep=4pt,
+	arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1}\hspace{0.3mm}#2 & \textit{\small{#3}} 
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#4}} \\
+        \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#3}} \\
+        \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+% \renewcommand{\labelitemii}{$\circ$}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%%%%%% DEFINE ELEMENTS HERE %%%%%%%
+\newcommand{\name}{PRIYANSHU KUMAR} % Your Name
+\newcommand{\course}{MTech.} % Your Course
+\newcommand{\roll}{2511MC06} % Your Roll No.
+\newcommand{\phone}{6206701613}% Your Phone Number
+\newcommand{\emaila}{kumar4475priyanshu@gmail.com} %Email 1
+\newcommand{\emailb}{priyanshu\_2511mc06@iitp.ac.in} %Email 2
+\newcommand{\github}{Priyans4475} %Github
+\newcommand{\website}{https://example.com/} %Website
+\newcommand{\linkedin}{Linkedin} %linkedin
+
+
+
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+%----------HEADING-----------------
+\parbox{2.35cm}{%
+
+\includegraphics[width=2cm,clip]{logo.png}
+
+}\parbox{\dimexpr\linewidth-2.8cm\relax}{
+\begin{tabularx}{\linewidth}{L r}
+  \textbf{\LARGE \name} & +91-\phone\\
+  {Roll No.:\roll} & \href{mailto:\emaila}{\emaila} \\
+  \course &  \href{mailto:\emailb}{\emailb}\\
+  {Mathematics and Computing} &  \href{https://github.com/\github}{Github} \\
+  {Indian Institute Of Technology, Patna} & \href{https://www.linkedin.com/in/priyanshu-kumar-72356822b/}{\linkedin}
+\end{tabularx}
+}
+
+
+
+%-----------EDUCATION-----------------
+% \section{Education}
+%   \resumeSubHeadingListStart
+%     \resumeSubheading
+%       {Indian Institute of Technology Guwahati}{Guwahati, India}
+%       {Bachelor of Technology in Mathematics and Computing ;  GPA: 8.10}{July. 2015 -- July. 2019 (Expected)}
+%     \resumeSubheading
+%       {Burdwan Model School}{Burdwan, W.B}
+%       {Central Board of Secondary Education (Class XII);  Percentage: 96.60}{March. 2015}
+%   \resumeSubHeadingListEnd\vspace{-3mm}
+\section{Education}
+\setlength{\tabcolsep}{5pt} % Default value: 6pt
+% \renewcommand{\arraystretch}{1.1} % Default value: 1https://www.overleaf.com/project/61fc166d7eab8975b2ab74d0
+\small{\begin{tabularx}
+{\dimexpr\textwidth-3mm\relax}{|c|C|c|c|}
+  \hline
+  \textbf{Degree/Certificate } & \textbf{Institute/Board} & \textbf{CGPA/Percentage} & \textbf{Year}\\
+  \hline
+  M.Tech. (MnC) & Indian Institute of Technology, Patna &  (Current) & 2025-Present\\
+  \hline
+  B.Tech. (CSE) & Rungta College of Engineering and Technology, Bhilai & 8.29 & 2021-2025\\ %Optional
+  \hline
+  Senior Secondary & BSEB Board & 84.4\% & 2021 \\
+  \hline
+  Secondary & CBSE Board & 82\% & 2019 \\
+  \hline
+\end{tabularx}}
+\vspace{-2mm}
+
+
+%-----------PROJECTS-----------------
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProject{ISRO Research Project}{Python, Python Libraries}{May 2024 -- Feb 2025}{}
+  \resumeItemListStart
+    \item{Worked on plotting graphs of variation of partial pressure of gas and binary datasets using SPICE kernel for feature extraction.}
+    \item{Worked under the guidance of an ISRO scientist on domain-specific innovation.}
+  \resumeItemListEnd
+
+  \resumeProject{Audio Enhancing Model}{Deep Learning, Generative Models}{Feb 2024 -- Jun 2024}{}
+  \resumeItemListStart
+    \item{Developed an audio-enhancing model using deep learning and generative models to improve audio quality.}
+    \item{Focused on separating instrumental sounds, background noise, and lyrics for studio-level clarity.}
+  \resumeItemListEnd
+
+  \resumeProject{Bookbazaar}{React, Express.js, MongoDB, REST API, Postman}{Mar 2024}{}
+  \resumeItemListStart
+    \item{Developed an online book exploration website with dashboard for bookstores.}
+    \item{Integrated Google Books API for searching new books and implemented CRUD operations on books/authors.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+%-----------SKILLS-----------------
+
+\vspace{-5.5mm}
+\section{Key Courses Taken}
+ \resumeHeadingSkillStart
+  \resumeSubItem{} % Category
+    {Data Structure,Algorithms,DBMS,Machine Learning, Artificial Intelligence, Deep learning, Operating System}
+%  \resumeSubItem{Operating Systems}
+%  {Windows, Linux*} 
+% \hfill \textit{\footnotesize{* Elementary proficiency}} \hspace{3mm}
+ \resumeHeadingSkillEnd
+
+\section{Technical Skills}
+ \resumeHeadingSkillStart
+  \resumeSubItem{Programming: } % Category
+    { C/C++,Python,R,JavaScript,SQL}
+ \resumeSubItem{Tools \& OS: } % Category
+    {Git, Jupyter Notebook,Google Colab, Linux, Windows } % Skills
+ \resumeSubItem{Libraries/Frameworks: } % Category
+    {Pandas, Numpy, scikit-learn, JQuery}
+    
+     \resumeSubItem{Web Skills: } % Category
+    {HTML/CSS/JS, ReactJS/NextJS}
+%  \resumeSubItem{Operating Systems}
+%  {Windows, Linux*} 
+% \hfill \textit{\footnotesize{* Elementary proficiency}} \hspace{3mm}
+ \resumeHeadingSkillEnd
+
+
+\section{Positions of Responsibility}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+  \resumeSubheading{Rungta Business Incubation Club}{Bhilai}{Vice-President}{Jan 2022 -- Dec 2023}
+  \resumeSubheading{SIH 2023}{Rungta College}{Co-ordinator}{Dec 2023}
+\resumeSubHeadingListEnd
+\vspace{-4mm}
+
+
+%-----------ACHIEVEMENTS-----------------
+\section{Achievements}
+\resumeSubHeadingListStart
+  \resumeItem{}{Solved 400+ DSA questions on GeeksforGeeks (Ranked 4th in college).}
+  \resumeItem{}{Solved 350+ DSA questions on LeetCode with a max rating of 1670+.}
+  \resumeItem{}{Secured AIR 1691 in LeetCode Biweekly Contest 117.}
+  \resumeItem{}{Secured AIR 408 in CodeChef Starter 121 (Div 4).}
+  \resumeItem{}{Secured AIR 778 in CodeCombat 3.0 (Coding Ninjas).}
+  \resumeItem{}{Received appreciation certificate in Internal Hackathon.}
+\resumeSubHeadingListEnd
+\vspace{-4mm}
+
+\section{Certifications}
+\vspace{-0.2mm}
+\resumeSubHeadingListStart
+\resumePOR{}{
+DSA in c++ from Campus connection
+}{}
+
+\resumePOR{}{
+Backend in Node js from Campus connection
+}{}
+
+\resumeSubHeadingListEnd
+
+
+
+\hspace*{-5mm}\rule{1.035\textwidth}{0.1mm}
+
+%-------------------------------------------
+\end{document}
